@@ -1,5 +1,7 @@
 # mathamagician.com   
 
+## This project is largely unmaintained right now, I may get back to it when I have more time. Mainly keeping it here because I like the domain, haha
+
 ### This is the GitHub repo for my website, mathamagician.com. I'll have math-related pages, tutorials, explanations, and eventually posts corresponding with videos I'll make.
 
 ### About:
